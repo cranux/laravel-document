@@ -200,10 +200,10 @@ html {
   display: none !important;
 }
 
-/* Full-bleed desktop layout: sidebar flush left, content & navbar span 100% width */
+/* Full-bleed desktop layout for doc pages ONLY; homepage navbar stays centered */
 @media (min-width: 960px) {
   .VPNavBar:not(.has-sidebar) .container {
-    max-width: 100% !important;
+    max-width: 1240px !important;
     padding: 0 32px !important;
   }
 
@@ -920,7 +920,7 @@ html {
 }
 
 .VPFooter .container {
-  max-width: 100% !important;
+  max-width: 1240px !important;
 }
 
 .VPFooter .message,
