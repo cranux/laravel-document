@@ -200,12 +200,17 @@ html {
   display: none !important;
 }
 
-/* Desktop-only sidebar title column alignment (NEVER slice mobile header!) */
+/* Desktop-only sidebar title column alignment (target ONLY outer container > .title!) */
 @media (min-width: 960px) {
-  .VPNavBar.has-sidebar .title {
+  .VPNavBar.has-sidebar .container > .title {
     background-color: var(--lv-bg-sidebar) !important;
     border-bottom: 1px solid var(--lv-border) !important;
     border-right: 1px solid var(--lv-border) !important;
+  }
+
+  .VPNavBar.has-sidebar .VPNavBarTitle .title {
+    border: none !important;
+    background: transparent !important;
   }
 }
 
@@ -296,8 +301,6 @@ html {
 .VPSidebar {
   background-color: var(--lv-bg-sidebar) !important;
   border-right: 1px solid var(--lv-border) !important;
-  padding-left: 20px !important;
-  padding-right: 20px !important;
   scrollbar-width: thin;
   scrollbar-color: var(--lv-border-strong) transparent;
 }
@@ -410,7 +413,7 @@ html {
    ========================================================================== */
 
 .VPDoc .content-container {
-  max-width: 680px !important;
+  max-width: 720px !important;
 }
 
 .vp-doc {
