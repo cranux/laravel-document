@@ -166,6 +166,21 @@ html {
   background-color: rgba(200, 35, 0, 0.16);
 }
 
+.dark ::selection {
+  background-color: rgba(255, 92, 71, 0.28);
+}
+
+/* JetBrains Mono ligatures turn `=>` into ⇒ and `->` into →, which misreads
+   PHP / Rust / Go source and doesn't match what the copy button yields */
+code,
+kbd,
+pre,
+.vp-code,
+[class*='language-'] code {
+  font-variant-ligatures: none;
+  font-feature-settings: 'liga' 0, 'calt' 0;
+}
+
 :focus-visible {
   outline: 2px solid var(--lv-red);
   outline-offset: 2px;
@@ -251,11 +266,18 @@ html {
     justify-content: space-between !important;
   }
 
-  .VPDoc .content {
+  /* `> .content` only: a bare `.VPDoc .content` also hits the outline's inner
+     `.content`, stripping its left indent and adding 128px of dead space */
+  .VPDoc .container > .content {
     flex: 1 1 auto !important;
     min-width: 0 !important;
     max-width: none !important;
     padding: 0 24px 128px 0 !important;
+  }
+
+  /* Align the search trigger with the article's left edge (VPDoc padding 36px) */
+  .VPNavBar.has-sidebar .VPNavBarSearch {
+    padding-left: 36px !important;
   }
 
   .VPDoc .content-container,
@@ -267,7 +289,7 @@ html {
 }
 
 @media (min-width: 1280px) {
-  .VPDoc .content {
+  .VPDoc .container > .content {
     padding: 0 40px 128px 0 !important;
   }
 
@@ -334,13 +356,65 @@ html {
   color: var(--lv-ink-3) !important;
 }
 
-.DocSearch-Button .DocSearch-Button-Key {
-  border-radius: 4px !important;
-  border: 1px solid var(--lv-border) !important;
-  background-color: var(--lv-bg) !important;
-  font-family: var(--vp-font-family-mono) !important;
+/* "Ctrl K" / "⌘K" rendered as ONE keycap: VitePress splits it into two <kbd>s,
+   so the border lives on the wrapper and the keys themselves stay flat */
+.DocSearch-Button .DocSearch-Button-Keys {
+  gap: 3px;
+  height: 20px;
+  margin-left: 10px;
+  padding: 0 6px;
+  border-radius: 4px;
+  border: 1px solid var(--lv-border);
+  background-color: var(--lv-bg);
+  transition: border-color 150ms var(--lv-ease);
+}
+
+.DocSearch-Button .DocSearch-Button-Key,
+.DocSearch-Button .DocSearch-Button-Key + .DocSearch-Button-Key {
+  margin: 0 !important;
+  padding: 0 !important;
+  height: 18px !important;
+  line-height: 18px !important;
+  border: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  font-family: var(--vp-font-family-base) !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  color: var(--lv-ink-3) !important;
+}
+
+.DocSearch-Button .DocSearch-Button-Key:first-child::after {
   font-size: 11px !important;
   color: var(--lv-ink-3) !important;
+}
+
+.DocSearch-Button:hover .DocSearch-Button-Keys {
+  border-color: var(--lv-border-strong);
+}
+
+/* "官方原版" dropdown matches the sibling nav links (VitePress default is 14px/ink-1) */
+.VPNavBarMenuGroup .button .text {
+  font-size: 13.5px !important;
+  font-weight: 500 !important;
+  color: var(--lv-ink-2) !important;
+  transition: color 150ms var(--lv-ease) !important;
+}
+
+.VPNavBarMenuGroup:hover .button .text {
+  color: var(--lv-ink-1) !important;
+}
+
+.VPNavBarMenuGroup .button .text-icon {
+  margin-left: 3px !important;
+  font-size: 12px !important;
+  color: var(--lv-ink-3);
+  transition: transform 200ms var(--lv-ease);
+}
+
+.VPNavBarMenuGroup:hover .text-icon,
+.VPNavBarMenuGroup .button[aria-expanded='true'] .text-icon {
+  transform: rotate(180deg);
 }
 
 .VPMenu {
@@ -393,6 +467,14 @@ html {
   padding-top: 0 !important;
 }
 
+/* VitePress fixes `.group` to sidebar-width - 64px, which left every caret and
+   active pill ~16px short of the language/version switcher's right edge */
+@media (min-width: 960px) {
+  .VPSidebar .group {
+    width: auto !important;
+  }
+}
+
 .VPSidebarItem.level-0 {
   padding-bottom: 10px !important;
 }
@@ -402,10 +484,13 @@ html {
   padding-top: 4px !important;
 }
 
+/* Bleed 8px each side for the hover pill; width must grow too, otherwise the
+   row is merely shifted left and the caret lands 16px short of the column edge */
 .VPSidebarItem.level-0 > .item {
   border-radius: 6px;
   padding: 0 8px;
   margin: 0 -8px;
+  width: calc(100% + 16px);
   transition: background-color 140ms var(--lv-ease);
 }
 
@@ -416,15 +501,22 @@ html {
 }
 
 .VPSidebarItem.level-0 > .item > .text {
-  font-size: 13px !important;
-  font-weight: 700 !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
   color: var(--lv-ink-1) !important;
   padding: 6px 0 !important;
   line-height: 20px !important;
 }
 
 .VPSidebarItem.level-0 > .item .caret {
+  margin-right: -8px !important;
   color: var(--lv-ink-3) !important;
+}
+
+/* Default 18px chevron outweighs the 13.5px group label */
+.VPSidebarItem.level-0 > .item .caret-icon {
+  font-size: 15px !important;
+  transition: transform 200ms var(--lv-ease) !important;
 }
 
 .VPSidebarItem.level-0 > .items {
@@ -458,7 +550,7 @@ html {
   font-size: 13.5px !important;
   line-height: 1.45 !important;
   padding: 0 !important;
-  font-weight: 450 !important;
+  font-weight: 400 !important;
   color: var(--lv-ink-2) !important;
 }
 
@@ -499,6 +591,12 @@ html {
 .vp-doc h6 {
   font-weight: 700;
   color: var(--lv-ink-1);
+  text-wrap: balance;
+}
+
+.vp-doc p,
+.vp-doc li {
+  text-wrap: pretty;
 }
 
 .vp-doc h1 {
@@ -566,14 +664,18 @@ html {
   text-decoration-color: var(--lv-red);
 }
 
-/* Smooth anchor jump for Laravel <a id="..." name="..."></a> tags */
-.vp-doc a[id] {
+/* Leftover Laravel <a id="..."></a> anchors that don't precede a heading
+   (those that do are moved onto the heading in config.mts). VitePress already
+   applies its scrollOffset when jumping, so no extra positional offset here. */
+.vp-doc a[id]:empty {
   display: block;
-  position: relative;
-  top: -80px;
-  visibility: hidden;
   height: 0;
+  visibility: hidden;
   pointer-events: none;
+}
+
+.vp-doc p:has(> a[id]:empty:only-child) {
+  margin: 0;
 }
 
 /* Hide redundant in-markdown top TOC list (desktop has right outline, mobile has VPLocalNav outline drawer) */
@@ -608,21 +710,40 @@ html {
    Inline Code & Fenced Code Blocks (8px radius, crisp high-contrast tokens)
    ========================================================================== */
 
+/* Borderless chip: paragraphs dense with `POST`/`PUT`/`PATCH` read as a row of
+   boxes when every token is outlined */
 .vp-doc :not(pre) > code {
   font-family: var(--vp-font-family-mono);
   font-size: 0.85em;
   font-weight: 500;
-  padding: 2px 6px;
-  border-radius: 5px;
+  padding: 0.18em 0.42em;
+  border-radius: 4px;
   background-color: var(--vp-code-bg);
-  border: 1px solid var(--lv-border);
+  border: none;
   color: var(--vp-code-color);
-  word-break: break-word;
+  overflow-wrap: break-word;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 .vp-doc a > code {
   color: var(--lv-red);
-  border-color: var(--lv-red-border);
+  background-color: var(--lv-red-soft);
+  transition: background-color 140ms var(--lv-ease);
+}
+
+.vp-doc a:hover > code {
+  background-color: rgba(200, 35, 0, 0.14);
+}
+
+.dark .vp-doc a:hover > code {
+  background-color: rgba(255, 92, 71, 0.22);
+}
+
+/* Headings carry their own weight; tone the chip down so it doesn't shout */
+.vp-doc :is(h2, h3, h4) > code {
+  font-size: 0.88em;
+  font-weight: 600;
 }
 
 .vp-doc div[class*='language-'] {
@@ -795,22 +916,77 @@ html {
   white-space: nowrap;
 }
 
-.vp-doc .collection-method-list ul,
-.vp-doc ul.collection-method-list {
-  columns: 3;
-  column-gap: 1.5rem;
-  list-style: none;
-  padding: 16px 20px;
+/* Method indexes (集合 / 辅助函数 / 字符串 / 验证规则 / Dusk / 迁移 / HTTP 测试).
+   Laravel ships these as one <p> of links styled by an inline <style> that
+   prepare-vitepress.py strips; Vue's whitespace condensing then glues every
+   link into one run-on line. This ports the original column layout. */
+.vp-doc .collection-method-list {
+  margin: 20px 0 28px;
+  padding: 14px 18px;
   border: 1px solid var(--lv-border);
   border-radius: 8px;
   background-color: var(--lv-bg-sidebar);
 }
 
-@media (max-width: 768px) {
-  .vp-doc .collection-method-list ul,
-  .vp-doc ul.collection-method-list {
+.vp-doc .collection-method-list > p {
+  margin: 0;
+  columns: 12.5em auto;
+  column-gap: 24px;
+  line-height: 1.5;
+}
+
+.vp-doc .collection-method-list > p > a {
+  display: block;
+  padding: 3px 0;
+  break-inside: avoid;
+  overflow-wrap: anywhere;
+  font-size: 13.5px;
+  font-weight: 400 !important;
+  color: var(--lv-ink-2) !important;
+  text-decoration: none !important;
+  transition: color 120ms var(--lv-ease);
+}
+
+.vp-doc .collection-method-list > p > a:hover {
+  color: var(--lv-red) !important;
+}
+
+@media (max-width: 480px) {
+  .vp-doc .collection-method-list > p {
     columns: 2;
+    column-gap: 16px;
   }
+}
+
+/* Per-method headings: generous separation, as on laravel.com */
+.vp-doc .collection-method:not(.first-collection-method) {
+  margin-top: 44px;
+}
+
+/* Homestead / Valet software lists */
+.vp-doc #software-list > ul {
+  columns: 2;
+  column-gap: 48px;
+}
+
+.vp-doc #valet-support > ul {
+  columns: 3;
+  column-gap: 32px;
+}
+
+.vp-doc :is(#software-list, #valet-support) > ul > li {
+  break-inside: avoid;
+}
+
+@media (max-width: 640px) {
+  .vp-doc #software-list > ul,
+  .vp-doc #valet-support > ul {
+    columns: 1;
+  }
+}
+
+.vp-doc .overflow-auto {
+  overflow-x: auto;
 }
 
 /* ==========================================================================

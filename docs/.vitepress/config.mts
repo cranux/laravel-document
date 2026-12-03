@@ -78,6 +78,49 @@ export default defineConfig({
         const zhTitle = alertLabels[key] ?? title
         return `<div class="${key} custom-block github-alert"><p class="custom-block-title">${zhTitle}</p>\n`
       }
+
+      // Laravel 原文在每个标题前放置 `<a id="route-parameters" name="route-parameters"></a>`，
+      // 渲染后变成标题前一个空 <p>：锚点跳转会停在标题上方几十像素、右侧目录高亮错位。
+      // 这里把该英文 id 直接挪到紧随其后的标题上（与 laravel.com 的 URL 锚点一致），并移除空段落。
+      const legacyAnchorRe = /^<a\s+(?:id|name)="([^"]+)"(?:\s+(?:id|name)="[^"]*")?\s*>$/
+      md.core.ruler.after('anchor', 'lv_legacy_anchor', (state) => {
+        const tokens = state.tokens
+        const usedIds = new Set<string>()
+        for (const t of tokens) {
+          if (t.type === 'heading_open') {
+            const id = t.attrGet('id')
+            if (id) usedIds.add(id)
+          }
+        }
+        for (let i = 0; i < tokens.length - 3; i++) {
+          const [pOpen, inline, pClose, heading] = tokens.slice(i, i + 4)
+          if (pOpen.type !== 'paragraph_open' || pClose.type !== 'paragraph_close') continue
+          if (heading.type !== 'heading_open' || inline.type !== 'inline') continue
+          const kids = inline.children ?? []
+          if (kids.length !== 2 || kids[0].type !== 'html_inline' || kids[1].content.trim() !== '</a>') continue
+          const m = kids[0].content.trim().match(legacyAnchorRe)
+          if (!m) continue
+          const newId = m[1]
+          const oldId = heading.attrGet('id')
+          if (!oldId) continue
+          // English titles (e.g. "### SQLite") already slug to the same id:
+          // the leftover <a> would only duplicate it
+          if (oldId === newId) {
+            tokens.splice(i, 3)
+            continue
+          }
+          if (usedIds.has(newId)) continue
+          heading.attrSet('id', newId)
+          usedIds.delete(oldId)
+          usedIds.add(newId)
+          for (const child of tokens[i + 4]?.children ?? []) {
+            if (child.type === 'link_open' && child.attrGet('href') === `#${oldId}`) {
+              child.attrSet('href', `#${newId}`)
+            }
+          }
+          tokens.splice(i, 3)
+        }
+      })
     },
   },
   themeConfig: {

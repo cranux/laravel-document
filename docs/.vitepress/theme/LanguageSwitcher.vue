@@ -105,7 +105,10 @@ function onVersionChange(event: Event) {
         rel="noopener noreferrer"
         title="查看 laravel.com 英文原版文档"
       >
-        <span>英文版 ↗</span>
+        <span>英文版</span>
+        <svg class="lv-ext" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M5.5 10.5l5-5M6.5 5.5h4v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
       </a>
     </div>
   </div>
@@ -218,8 +221,9 @@ function onVersionChange(event: Event) {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 2px;
   height: 34px;
-  padding: 0 10px;
+  padding: 0 8px 0 10px;
   border: 1px solid var(--lv-border);
   border-radius: 6px;
   background-color: var(--lv-bg);
@@ -232,10 +236,22 @@ function onVersionChange(event: Event) {
   transition: border-color 140ms var(--lv-ease), color 140ms var(--lv-ease);
 }
 
+.lv-ext {
+  width: 14px;
+  height: 14px;
+  color: var(--lv-ink-3);
+  transition: color 140ms var(--lv-ease), transform 180ms var(--lv-ease);
+}
+
 @media (hover: hover) and (pointer: fine) {
   .lv-orig-link:hover {
-    border-color: var(--lv-red);
+    border-color: var(--lv-red-border);
     color: var(--lv-red);
+  }
+
+  .lv-orig-link:hover .lv-ext {
+    color: currentColor;
+    transform: translate(1px, -1px);
   }
 }
 
