@@ -401,9 +401,10 @@ const matrixRows = [
 }
 
 .lv-wrap {
-  max-width: 1200px;
+  width: 100%;
+  max-width: none;
   margin: 0 auto;
-  padding: 0 28px;
+  padding: 0 clamp(20px, 3vw, 48px);
 }
 
 @media (max-width: 640px) {
@@ -468,7 +469,7 @@ const matrixRows = [
   line-height: 1.75;
   color: var(--lv-ink-2);
   margin: 0 0 26px;
-  max-width: 44ch;
+  max-width: 60ch;
 }
 
 .lv-actions {

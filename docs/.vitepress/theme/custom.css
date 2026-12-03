@@ -200,9 +200,21 @@ html {
   display: none !important;
 }
 
-/* Desktop-only sidebar title column alignment (target ONLY outer container > .title!) */
+/* Full-bleed desktop layout: sidebar flush left, content & navbar span 100% width */
 @media (min-width: 960px) {
+  .VPNavBar:not(.has-sidebar) .container {
+    max-width: 100% !important;
+    padding: 0 32px !important;
+  }
+
+  .VPNavBar.has-sidebar .container {
+    max-width: 100% !important;
+  }
+
   .VPNavBar.has-sidebar .container > .title {
+    width: var(--vp-sidebar-width) !important;
+    padding-left: 24px !important;
+    padding-right: 24px !important;
     background-color: var(--lv-bg-sidebar) !important;
     border-bottom: 1px solid var(--lv-border) !important;
     border-right: 1px solid var(--lv-border) !important;
@@ -211,6 +223,62 @@ html {
   .VPNavBar.has-sidebar .VPNavBarTitle .title {
     border: none !important;
     background: transparent !important;
+  }
+
+  .VPNavBar.has-sidebar .container > .content {
+    padding-left: var(--vp-sidebar-width) !important;
+    padding-right: 32px !important;
+  }
+
+  .VPSidebar {
+    width: var(--vp-sidebar-width) !important;
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+  }
+
+  .VPContent.has-sidebar,
+  .VPLocalNav.has-sidebar {
+    padding-left: var(--vp-sidebar-width) !important;
+    padding-right: 0 !important;
+  }
+
+  .VPDoc {
+    padding: 40px 36px 0 !important;
+  }
+
+  .VPDoc .container {
+    max-width: 100% !important;
+    justify-content: space-between !important;
+  }
+
+  .VPDoc .content {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    padding: 0 24px 128px 0 !important;
+  }
+
+  .VPDoc .content-container,
+  .VPDoc.has-aside .content-container {
+    max-width: none !important;
+    width: 100% !important;
+    margin: 0 !important;
+  }
+}
+
+@media (min-width: 1280px) {
+  .VPDoc .content {
+    padding: 0 40px 128px 0 !important;
+  }
+
+  .VPDoc .aside {
+    flex: 0 0 260px !important;
+    max-width: 260px !important;
+    padding-left: 28px !important;
+  }
+
+  .VPDoc .aside-container {
+    width: 232px !important;
   }
 }
 
@@ -412,8 +480,9 @@ html {
    Calibrated measure (680px -> ~38 CJK chars/line), high contrast, calm rhythm
    ========================================================================== */
 
+/* Content container stretches fluidly to fill desktop viewport (overridden above >=960px) */
 .VPDoc .content-container {
-  max-width: 720px !important;
+  max-width: none !important;
 }
 
 .vp-doc {
@@ -847,7 +916,11 @@ html {
 .VPFooter {
   border-top: 1px solid var(--lv-border) !important;
   background-color: var(--lv-bg-sidebar) !important;
-  padding: 28px 24px !important;
+  padding: 28px 32px !important;
+}
+
+.VPFooter .container {
+  max-width: 100% !important;
 }
 
 .VPFooter .message,
