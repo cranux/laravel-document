@@ -1,0 +1,396 @@
+{
+  "lang": "rust",
+  "version": "0.x",
+  "sections": [
+    {
+      "title": "Getting Started",
+      "items": [
+        {
+          "title": "Installation",
+          "slug": "installation",
+          "href": "/rust/docs/0.x/installation"
+        },
+        {
+          "title": "Development",
+          "slug": "development",
+          "href": "/rust/docs/0.x/development"
+        },
+        {
+          "title": "Configuration",
+          "slug": "configuration",
+          "href": "/rust/docs/0.x/configuration"
+        },
+        {
+          "title": "Directory Structure",
+          "slug": "structure",
+          "href": "/rust/docs/0.x/structure"
+        },
+        {
+          "title": "The Prelude",
+          "slug": "prelude",
+          "href": "/rust/docs/0.x/prelude"
+        },
+        {
+          "title": "Deployment",
+          "slug": "deployment",
+          "href": "/rust/docs/0.x/deployment"
+        }
+      ]
+    },
+    {
+      "title": "Architecture Concepts",
+      "items": [
+        {
+          "title": "Request Lifecycle",
+          "slug": "lifecycle",
+          "href": "/rust/docs/0.x/lifecycle"
+        },
+        {
+          "title": "Service Container",
+          "slug": "container",
+          "href": "/rust/docs/0.x/container"
+        },
+        {
+          "title": "The Context",
+          "slug": "context",
+          "href": "/rust/docs/0.x/context"
+        }
+      ]
+    },
+    {
+      "title": "The Basics",
+      "items": [
+        {
+          "title": "Routing",
+          "slug": "routing",
+          "href": "/rust/docs/0.x/routing"
+        },
+        {
+          "title": "Handlers",
+          "slug": "handlers",
+          "href": "/rust/docs/0.x/handlers"
+        },
+        {
+          "title": "Middleware",
+          "slug": "middleware",
+          "href": "/rust/docs/0.x/middleware"
+        },
+        {
+          "title": "Requests",
+          "slug": "requests",
+          "href": "/rust/docs/0.x/requests"
+        },
+        {
+          "title": "Validation",
+          "slug": "validation",
+          "href": "/rust/docs/0.x/validation"
+        },
+        {
+          "title": "Responses",
+          "slug": "responses",
+          "href": "/rust/docs/0.x/responses"
+        },
+        {
+          "title": "URL Generation",
+          "slug": "urls",
+          "href": "/rust/docs/0.x/urls"
+        },
+        {
+          "title": "Session",
+          "slug": "session",
+          "href": "/rust/docs/0.x/session"
+        },
+        {
+          "title": "Cookies",
+          "slug": "cookies",
+          "href": "/rust/docs/0.x/cookies"
+        },
+        {
+          "title": "CSRF Protection",
+          "slug": "csrf",
+          "href": "/rust/docs/0.x/csrf"
+        },
+        {
+          "title": "Error Handling",
+          "slug": "errors",
+          "href": "/rust/docs/0.x/errors"
+        },
+        {
+          "title": "Logging",
+          "slug": "logging",
+          "href": "/rust/docs/0.x/logging"
+        },
+        {
+          "title": "Tracing",
+          "slug": "tracing",
+          "href": "/rust/docs/0.x/tracing"
+        }
+      ]
+    },
+    {
+      "title": "Frontend",
+      "items": [
+        {
+          "title": "Inertia (React / Vue / Svelte)",
+          "slug": "inertia",
+          "href": "/rust/docs/0.x/inertia"
+        },
+        {
+          "title": "Views",
+          "slug": "views",
+          "href": "/rust/docs/0.x/views"
+        },
+        {
+          "title": "Templates",
+          "slug": "templates",
+          "href": "/rust/docs/0.x/templates"
+        },
+        {
+          "title": "Head Metadata",
+          "slug": "head",
+          "href": "/rust/docs/0.x/head"
+        }
+      ]
+    },
+    {
+      "title": "Digging Deeper",
+      "items": [
+        {
+          "title": "Broadcasting",
+          "slug": "broadcasting",
+          "href": "/rust/docs/0.x/broadcasting"
+        },
+        {
+          "title": "Cache",
+          "slug": "cache",
+          "href": "/rust/docs/0.x/cache"
+        },
+        {
+          "title": "Concurrency and Tasks",
+          "slug": "tasks",
+          "href": "/rust/docs/0.x/tasks"
+        },
+        {
+          "title": "Console",
+          "slug": "console",
+          "href": "/rust/docs/0.x/console"
+        },
+        {
+          "title": "Events",
+          "slug": "events",
+          "href": "/rust/docs/0.x/events"
+        },
+        {
+          "title": "Feature Flags",
+          "slug": "feature-flags",
+          "href": "/rust/docs/0.x/feature-flags"
+        },
+        {
+          "title": "File Storage",
+          "slug": "filesystem",
+          "href": "/rust/docs/0.x/filesystem"
+        },
+        {
+          "title": "HTTP Client",
+          "slug": "http-client",
+          "href": "/rust/docs/0.x/http-client"
+        },
+        {
+          "title": "Package Development",
+          "slug": "packages",
+          "href": "/rust/docs/0.x/packages"
+        },
+        {
+          "title": "Processes",
+          "slug": "processes",
+          "href": "/rust/docs/0.x/processes"
+        },
+        {
+          "title": "Queues",
+          "slug": "queues",
+          "href": "/rust/docs/0.x/queues"
+        },
+        {
+          "title": "Rate Limiting",
+          "slug": "rate-limiting",
+          "href": "/rust/docs/0.x/rate-limiting"
+        },
+        {
+          "title": "Task Scheduling",
+          "slug": "scheduling",
+          "href": "/rust/docs/0.x/scheduling"
+        },
+        {
+          "title": "WebSockets",
+          "slug": "websockets",
+          "href": "/rust/docs/0.x/websockets"
+        },
+        {
+          "title": "Workflows",
+          "slug": "workflows",
+          "href": "/rust/docs/0.x/workflows"
+        }
+      ]
+    },
+    {
+      "title": "Database",
+      "items": [
+        {
+          "title": "Getting Started",
+          "slug": "database",
+          "href": "/rust/docs/0.x/database"
+        },
+        {
+          "title": "Query Builder",
+          "slug": "queries",
+          "href": "/rust/docs/0.x/queries"
+        },
+        {
+          "title": "Pagination",
+          "slug": "pagination",
+          "href": "/rust/docs/0.x/pagination"
+        },
+        {
+          "title": "Schema Builder",
+          "slug": "schema",
+          "href": "/rust/docs/0.x/schema"
+        },
+        {
+          "title": "Migrations",
+          "slug": "migrations",
+          "href": "/rust/docs/0.x/migrations"
+        },
+        {
+          "title": "Seeding",
+          "slug": "seeding",
+          "href": "/rust/docs/0.x/seeding"
+        },
+        {
+          "title": "Redis",
+          "slug": "redis",
+          "href": "/rust/docs/0.x/redis"
+        }
+      ]
+    },
+    {
+      "title": "Models",
+      "items": [
+        {
+          "title": "Getting Started",
+          "slug": "models",
+          "href": "/rust/docs/0.x/models"
+        },
+        {
+          "title": "Relationships",
+          "slug": "model-relationships",
+          "href": "/rust/docs/0.x/model-relationships"
+        },
+        {
+          "title": "Factories",
+          "slug": "factories",
+          "href": "/rust/docs/0.x/factories"
+        },
+        {
+          "title": "Search",
+          "slug": "search",
+          "href": "/rust/docs/0.x/search"
+        }
+      ]
+    },
+    {
+      "title": "Security",
+      "items": [
+        {
+          "title": "Authentication",
+          "slug": "authentication",
+          "href": "/rust/docs/0.x/authentication"
+        },
+        {
+          "title": "Authorization",
+          "slug": "authorization",
+          "href": "/rust/docs/0.x/authorization"
+        },
+        {
+          "title": "Email Verification",
+          "slug": "verification",
+          "href": "/rust/docs/0.x/verification"
+        },
+        {
+          "title": "Encryption",
+          "slug": "encryption",
+          "href": "/rust/docs/0.x/encryption"
+        },
+        {
+          "title": "Hashing",
+          "slug": "hashing",
+          "href": "/rust/docs/0.x/hashing"
+        },
+        {
+          "title": "Resetting Passwords",
+          "slug": "passwords",
+          "href": "/rust/docs/0.x/passwords"
+        },
+        {
+          "title": "Social Login",
+          "slug": "social-login",
+          "href": "/rust/docs/0.x/social-login"
+        }
+      ]
+    },
+    {
+      "title": "Communication",
+      "items": [
+        {
+          "title": "Mail",
+          "slug": "mail",
+          "href": "/rust/docs/0.x/mail"
+        },
+        {
+          "title": "Notifications",
+          "slug": "notifications",
+          "href": "/rust/docs/0.x/notifications"
+        },
+        {
+          "title": "Slack",
+          "slug": "slack",
+          "href": "/rust/docs/0.x/slack"
+        },
+        {
+          "title": "SMS",
+          "slug": "sms",
+          "href": "/rust/docs/0.x/sms"
+        }
+      ]
+    },
+    {
+      "title": "Utilities",
+      "items": [
+        {
+          "title": "Dates and Time",
+          "slug": "time",
+          "href": "/rust/docs/0.x/time"
+        },
+        {
+          "title": "Lottery",
+          "slug": "lottery",
+          "href": "/rust/docs/0.x/lottery"
+        },
+        {
+          "title": "Strings",
+          "slug": "strings",
+          "href": "/rust/docs/0.x/strings"
+        }
+      ]
+    },
+    {
+      "title": "Testing",
+      "items": [
+        {
+          "title": "Testing",
+          "slug": "testing",
+          "href": "/rust/docs/0.x/testing"
+        }
+      ]
+    }
+  ]
+}

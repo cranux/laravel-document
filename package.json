@@ -1,0 +1,19 @@
+{
+  "name": "laravel-docs-zh",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Laravel 官方文档中文站（PHP 13.x / Rust 0.x / Go 0.x）",
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "fetch": "python3 scripts/fetch-docs.py",
+    "generate-sidebar": "python3 scripts/generate-sidebar.py",
+    "prepare-docs": "python3 scripts/prepare-vitepress.py"
+  },
+  "devDependencies": {
+    "vitepress": "1.6.3",
+    "vue": "3.5.13"
+  }
+}

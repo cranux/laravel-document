@@ -1,0 +1,1385 @@
+{
+  "php": {
+    "lang": "php",
+    "version": "13.x",
+    "sections": [
+      {
+        "title": "Prologue",
+        "items": [
+          {
+            "title": "Release Notes",
+            "slug": "releases",
+            "href": "/php/docs/releases"
+          },
+          {
+            "title": "Upgrade Guide",
+            "slug": "upgrade",
+            "href": "/php/docs/upgrade"
+          },
+          {
+            "title": "Contribution Guide",
+            "slug": "contributions",
+            "href": "/php/docs/contributions"
+          }
+        ]
+      },
+      {
+        "title": "Getting Started",
+        "items": [
+          {
+            "title": "Installation",
+            "slug": "installation",
+            "href": "/php/docs/installation"
+          },
+          {
+            "title": "Configuration",
+            "slug": "configuration",
+            "href": "/php/docs/configuration"
+          },
+          {
+            "title": "Agentic Development",
+            "slug": "ai",
+            "href": "/php/docs/ai"
+          },
+          {
+            "title": "Directory Structure",
+            "slug": "structure",
+            "href": "/php/docs/structure"
+          },
+          {
+            "title": "Frontend",
+            "slug": "frontend",
+            "href": "/php/docs/frontend"
+          },
+          {
+            "title": "Starter Kits",
+            "slug": "starter-kits",
+            "href": "/php/docs/starter-kits"
+          },
+          {
+            "title": "Deployment",
+            "slug": "deployment",
+            "href": "/php/docs/deployment"
+          }
+        ]
+      },
+      {
+        "title": "Architecture Concepts",
+        "items": [
+          {
+            "title": "Request Lifecycle",
+            "slug": "lifecycle",
+            "href": "/php/docs/lifecycle"
+          },
+          {
+            "title": "Service Container",
+            "slug": "container",
+            "href": "/php/docs/container"
+          },
+          {
+            "title": "Service Providers",
+            "slug": "providers",
+            "href": "/php/docs/providers"
+          },
+          {
+            "title": "Facades",
+            "slug": "facades",
+            "href": "/php/docs/facades"
+          }
+        ]
+      },
+      {
+        "title": "The Basics",
+        "items": [
+          {
+            "title": "Routing",
+            "slug": "routing",
+            "href": "/php/docs/routing"
+          },
+          {
+            "title": "Middleware",
+            "slug": "middleware",
+            "href": "/php/docs/middleware"
+          },
+          {
+            "title": "CSRF Protection",
+            "slug": "csrf",
+            "href": "/php/docs/csrf"
+          },
+          {
+            "title": "Controllers",
+            "slug": "controllers",
+            "href": "/php/docs/controllers"
+          },
+          {
+            "title": "Requests",
+            "slug": "requests",
+            "href": "/php/docs/requests"
+          },
+          {
+            "title": "Responses",
+            "slug": "responses",
+            "href": "/php/docs/responses"
+          },
+          {
+            "title": "Views",
+            "slug": "views",
+            "href": "/php/docs/views"
+          },
+          {
+            "title": "Blade Templates",
+            "slug": "blade",
+            "href": "/php/docs/blade"
+          },
+          {
+            "title": "Asset Bundling",
+            "slug": "vite",
+            "href": "/php/docs/vite"
+          },
+          {
+            "title": "URL Generation",
+            "slug": "urls",
+            "href": "/php/docs/urls"
+          },
+          {
+            "title": "Session",
+            "slug": "session",
+            "href": "/php/docs/session"
+          },
+          {
+            "title": "Validation",
+            "slug": "validation",
+            "href": "/php/docs/validation"
+          },
+          {
+            "title": "Error Handling",
+            "slug": "errors",
+            "href": "/php/docs/errors"
+          },
+          {
+            "title": "Logging",
+            "slug": "logging",
+            "href": "/php/docs/logging"
+          }
+        ]
+      },
+      {
+        "title": "Digging Deeper",
+        "items": [
+          {
+            "title": "Artisan Console",
+            "slug": "artisan",
+            "href": "/php/docs/artisan"
+          },
+          {
+            "title": "Broadcasting",
+            "slug": "broadcasting",
+            "href": "/php/docs/broadcasting"
+          },
+          {
+            "title": "Cache",
+            "slug": "cache",
+            "href": "/php/docs/cache"
+          },
+          {
+            "title": "Collections",
+            "slug": "collections",
+            "href": "/php/docs/collections"
+          },
+          {
+            "title": "Concurrency",
+            "slug": "concurrency",
+            "href": "/php/docs/concurrency"
+          },
+          {
+            "title": "Context",
+            "slug": "context",
+            "href": "/php/docs/context"
+          },
+          {
+            "title": "Contracts",
+            "slug": "contracts",
+            "href": "/php/docs/contracts"
+          },
+          {
+            "title": "Events",
+            "slug": "events",
+            "href": "/php/docs/events"
+          },
+          {
+            "title": "File Storage",
+            "slug": "filesystem",
+            "href": "/php/docs/filesystem"
+          },
+          {
+            "title": "Helpers",
+            "slug": "helpers",
+            "href": "/php/docs/helpers"
+          },
+          {
+            "title": "HTTP Client",
+            "slug": "http-client",
+            "href": "/php/docs/http-client"
+          },
+          {
+            "title": "Images",
+            "slug": "images",
+            "href": "/php/docs/images"
+          },
+          {
+            "title": "Localization",
+            "slug": "localization",
+            "href": "/php/docs/localization"
+          },
+          {
+            "title": "Mail",
+            "slug": "mail",
+            "href": "/php/docs/mail"
+          },
+          {
+            "title": "Notifications",
+            "slug": "notifications",
+            "href": "/php/docs/notifications"
+          },
+          {
+            "title": "Package Development",
+            "slug": "packages",
+            "href": "/php/docs/packages"
+          },
+          {
+            "title": "Processes",
+            "slug": "processes",
+            "href": "/php/docs/processes"
+          },
+          {
+            "title": "Queues",
+            "slug": "queues",
+            "href": "/php/docs/queues"
+          },
+          {
+            "title": "Rate Limiting",
+            "slug": "rate-limiting",
+            "href": "/php/docs/rate-limiting"
+          },
+          {
+            "title": "Search",
+            "slug": "search",
+            "href": "/php/docs/search"
+          },
+          {
+            "title": "Strings",
+            "slug": "strings",
+            "href": "/php/docs/strings"
+          },
+          {
+            "title": "Task Scheduling",
+            "slug": "scheduling",
+            "href": "/php/docs/scheduling"
+          }
+        ]
+      },
+      {
+        "title": "Security",
+        "items": [
+          {
+            "title": "Authentication",
+            "slug": "authentication",
+            "href": "/php/docs/authentication"
+          },
+          {
+            "title": "Authorization",
+            "slug": "authorization",
+            "href": "/php/docs/authorization"
+          },
+          {
+            "title": "Email Verification",
+            "slug": "verification",
+            "href": "/php/docs/verification"
+          },
+          {
+            "title": "Encryption",
+            "slug": "encryption",
+            "href": "/php/docs/encryption"
+          },
+          {
+            "title": "Hashing",
+            "slug": "hashing",
+            "href": "/php/docs/hashing"
+          },
+          {
+            "title": "Password Reset",
+            "slug": "passwords",
+            "href": "/php/docs/passwords"
+          }
+        ]
+      },
+      {
+        "title": "Database",
+        "items": [
+          {
+            "title": "Getting Started",
+            "slug": "database",
+            "href": "/php/docs/database"
+          },
+          {
+            "title": "Query Builder",
+            "slug": "queries",
+            "href": "/php/docs/queries"
+          },
+          {
+            "title": "Pagination",
+            "slug": "pagination",
+            "href": "/php/docs/pagination"
+          },
+          {
+            "title": "Migrations",
+            "slug": "migrations",
+            "href": "/php/docs/migrations"
+          },
+          {
+            "title": "Seeding",
+            "slug": "seeding",
+            "href": "/php/docs/seeding"
+          },
+          {
+            "title": "Redis",
+            "slug": "redis",
+            "href": "/php/docs/redis"
+          },
+          {
+            "title": "MongoDB",
+            "slug": "mongodb",
+            "href": "/php/docs/mongodb"
+          }
+        ]
+      },
+      {
+        "title": "Eloquent ORM",
+        "items": [
+          {
+            "title": "Getting Started",
+            "slug": "eloquent",
+            "href": "/php/docs/eloquent"
+          },
+          {
+            "title": "Relationships",
+            "slug": "eloquent-relationships",
+            "href": "/php/docs/eloquent-relationships"
+          },
+          {
+            "title": "Collections",
+            "slug": "eloquent-collections",
+            "href": "/php/docs/eloquent-collections"
+          },
+          {
+            "title": "Mutators / Casts",
+            "slug": "eloquent-mutators",
+            "href": "/php/docs/eloquent-mutators"
+          },
+          {
+            "title": "API Resources",
+            "slug": "eloquent-resources",
+            "href": "/php/docs/eloquent-resources"
+          },
+          {
+            "title": "Serialization",
+            "slug": "eloquent-serialization",
+            "href": "/php/docs/eloquent-serialization"
+          },
+          {
+            "title": "Factories",
+            "slug": "eloquent-factories",
+            "href": "/php/docs/eloquent-factories"
+          }
+        ]
+      },
+      {
+        "title": "AI",
+        "items": [
+          {
+            "title": "Getting Started",
+            "slug": "ai-getting-started",
+            "href": "/php/docs/ai-getting-started"
+          },
+          {
+            "title": "AI SDK",
+            "slug": "ai-sdk",
+            "href": "/php/docs/ai-sdk"
+          },
+          {
+            "title": "Converse",
+            "slug": "converse",
+            "href": "/php/docs/converse"
+          },
+          {
+            "title": "MCP",
+            "slug": "mcp",
+            "href": "/php/docs/mcp"
+          },
+          {
+            "title": "Boost",
+            "slug": "boost",
+            "href": "/php/docs/boost"
+          },
+          {
+            "title": "Agent Kit",
+            "slug": "agent-kit",
+            "href": "/php/docs/agent-kit"
+          }
+        ]
+      },
+      {
+        "title": "Testing",
+        "items": [
+          {
+            "title": "Getting Started",
+            "slug": "testing",
+            "href": "/php/docs/testing"
+          },
+          {
+            "title": "HTTP Tests",
+            "slug": "http-tests",
+            "href": "/php/docs/http-tests"
+          },
+          {
+            "title": "Console Tests",
+            "slug": "console-tests",
+            "href": "/php/docs/console-tests"
+          },
+          {
+            "title": "Browser Tests",
+            "slug": "dusk",
+            "href": "/php/docs/dusk"
+          },
+          {
+            "title": "Database",
+            "slug": "database-testing",
+            "href": "/php/docs/database-testing"
+          },
+          {
+            "title": "Mocking",
+            "slug": "mocking",
+            "href": "/php/docs/mocking"
+          }
+        ]
+      },
+      {
+        "title": "Packages",
+        "items": [
+          {
+            "title": "Cashier (Stripe)",
+            "slug": "billing",
+            "href": "/php/docs/billing"
+          },
+          {
+            "title": "Cashier (Paddle)",
+            "slug": "cashier-paddle",
+            "href": "/php/docs/cashier-paddle"
+          },
+          {
+            "title": "Dusk",
+            "slug": "dusk",
+            "href": "/php/docs/dusk"
+          },
+          {
+            "title": "Envoy",
+            "slug": "envoy",
+            "href": "/php/docs/envoy"
+          },
+          {
+            "title": "Fortify",
+            "slug": "fortify",
+            "href": "/php/docs/fortify"
+          },
+          {
+            "title": "Folio",
+            "slug": "folio",
+            "href": "/php/docs/folio"
+          },
+          {
+            "title": "Head",
+            "slug": "head",
+            "href": "/php/docs/head"
+          },
+          {
+            "title": "Homestead",
+            "slug": "homestead",
+            "href": "/php/docs/homestead"
+          },
+          {
+            "title": "Horizon",
+            "slug": "horizon",
+            "href": "/php/docs/horizon"
+          },
+          {
+            "title": "Mix",
+            "slug": "mix",
+            "href": "/php/docs/mix"
+          },
+          {
+            "title": "Octane",
+            "slug": "octane",
+            "href": "/php/docs/octane"
+          },
+          {
+            "title": "Passport",
+            "slug": "passport",
+            "href": "/php/docs/passport"
+          },
+          {
+            "title": "Pennant",
+            "slug": "pennant",
+            "href": "/php/docs/pennant"
+          },
+          {
+            "title": "Pint",
+            "slug": "pint",
+            "href": "/php/docs/pint"
+          },
+          {
+            "title": "Precognition",
+            "slug": "precognition",
+            "href": "/php/docs/precognition"
+          },
+          {
+            "title": "Prompts",
+            "slug": "prompts",
+            "href": "/php/docs/prompts"
+          },
+          {
+            "title": "Pulse",
+            "slug": "pulse",
+            "href": "/php/docs/pulse"
+          },
+          {
+            "title": "Reverb",
+            "slug": "reverb",
+            "href": "/php/docs/reverb"
+          },
+          {
+            "title": "Sail",
+            "slug": "sail",
+            "href": "/php/docs/sail"
+          },
+          {
+            "title": "Sanctum",
+            "slug": "sanctum",
+            "href": "/php/docs/sanctum"
+          },
+          {
+            "title": "Scout",
+            "slug": "scout",
+            "href": "/php/docs/scout"
+          },
+          {
+            "title": "Socialite",
+            "slug": "socialite",
+            "href": "/php/docs/socialite"
+          },
+          {
+            "title": "Telescope",
+            "slug": "telescope",
+            "href": "/php/docs/telescope"
+          },
+          {
+            "title": "Valet",
+            "slug": "valet",
+            "href": "/php/docs/valet"
+          }
+        ]
+      }
+    ]
+  },
+  "rust": {
+    "lang": "rust",
+    "version": "0.x",
+    "sections": [
+      {
+        "title": "Getting Started",
+        "items": [
+          {
+            "title": "Installation",
+            "slug": "installation",
+            "href": "/rust/docs/installation"
+          },
+          {
+            "title": "Development",
+            "slug": "development",
+            "href": "/rust/docs/development"
+          },
+          {
+            "title": "Configuration",
+            "slug": "configuration",
+            "href": "/rust/docs/configuration"
+          },
+          {
+            "title": "Directory Structure",
+            "slug": "structure",
+            "href": "/rust/docs/structure"
+          },
+          {
+            "title": "The Prelude",
+            "slug": "prelude",
+            "href": "/rust/docs/prelude"
+          },
+          {
+            "title": "Deployment",
+            "slug": "deployment",
+            "href": "/rust/docs/deployment"
+          }
+        ]
+      },
+      {
+        "title": "Architecture Concepts",
+        "items": [
+          {
+            "title": "Request Lifecycle",
+            "slug": "lifecycle",
+            "href": "/rust/docs/lifecycle"
+          },
+          {
+            "title": "Service Container",
+            "slug": "container",
+            "href": "/rust/docs/container"
+          },
+          {
+            "title": "The Context",
+            "slug": "context",
+            "href": "/rust/docs/context"
+          }
+        ]
+      },
+      {
+        "title": "The Basics",
+        "items": [
+          {
+            "title": "Routing",
+            "slug": "routing",
+            "href": "/rust/docs/routing"
+          },
+          {
+            "title": "Handlers",
+            "slug": "handlers",
+            "href": "/rust/docs/handlers"
+          },
+          {
+            "title": "Middleware",
+            "slug": "middleware",
+            "href": "/rust/docs/middleware"
+          },
+          {
+            "title": "Requests",
+            "slug": "requests",
+            "href": "/rust/docs/requests"
+          },
+          {
+            "title": "Validation",
+            "slug": "validation",
+            "href": "/rust/docs/validation"
+          },
+          {
+            "title": "Responses",
+            "slug": "responses",
+            "href": "/rust/docs/responses"
+          },
+          {
+            "title": "URL Generation",
+            "slug": "urls",
+            "href": "/rust/docs/urls"
+          },
+          {
+            "title": "Session",
+            "slug": "session",
+            "href": "/rust/docs/session"
+          },
+          {
+            "title": "Cookies",
+            "slug": "cookies",
+            "href": "/rust/docs/cookies"
+          },
+          {
+            "title": "CSRF Protection",
+            "slug": "csrf",
+            "href": "/rust/docs/csrf"
+          },
+          {
+            "title": "Error Handling",
+            "slug": "errors",
+            "href": "/rust/docs/errors"
+          },
+          {
+            "title": "Logging",
+            "slug": "logging",
+            "href": "/rust/docs/logging"
+          },
+          {
+            "title": "Tracing",
+            "slug": "tracing",
+            "href": "/rust/docs/tracing"
+          }
+        ]
+      },
+      {
+        "title": "Frontend",
+        "items": [
+          {
+            "title": "Inertia (React / Vue / Svelte)",
+            "slug": "inertia",
+            "href": "/rust/docs/inertia"
+          },
+          {
+            "title": "Views",
+            "slug": "views",
+            "href": "/rust/docs/views"
+          },
+          {
+            "title": "Templates",
+            "slug": "templates",
+            "href": "/rust/docs/templates"
+          },
+          {
+            "title": "Head Metadata",
+            "slug": "head",
+            "href": "/rust/docs/head"
+          }
+        ]
+      },
+      {
+        "title": "Digging Deeper",
+        "items": [
+          {
+            "title": "Broadcasting",
+            "slug": "broadcasting",
+            "href": "/rust/docs/broadcasting"
+          },
+          {
+            "title": "Cache",
+            "slug": "cache",
+            "href": "/rust/docs/cache"
+          },
+          {
+            "title": "Concurrency and Tasks",
+            "slug": "tasks",
+            "href": "/rust/docs/tasks"
+          },
+          {
+            "title": "Console",
+            "slug": "console",
+            "href": "/rust/docs/console"
+          },
+          {
+            "title": "Events",
+            "slug": "events",
+            "href": "/rust/docs/events"
+          },
+          {
+            "title": "Feature Flags",
+            "slug": "feature-flags",
+            "href": "/rust/docs/feature-flags"
+          },
+          {
+            "title": "File Storage",
+            "slug": "filesystem",
+            "href": "/rust/docs/filesystem"
+          },
+          {
+            "title": "HTTP Client",
+            "slug": "http-client",
+            "href": "/rust/docs/http-client"
+          },
+          {
+            "title": "Package Development",
+            "slug": "packages",
+            "href": "/rust/docs/packages"
+          },
+          {
+            "title": "Processes",
+            "slug": "processes",
+            "href": "/rust/docs/processes"
+          },
+          {
+            "title": "Queues",
+            "slug": "queues",
+            "href": "/rust/docs/queues"
+          },
+          {
+            "title": "Rate Limiting",
+            "slug": "rate-limiting",
+            "href": "/rust/docs/rate-limiting"
+          },
+          {
+            "title": "Task Scheduling",
+            "slug": "scheduling",
+            "href": "/rust/docs/scheduling"
+          },
+          {
+            "title": "WebSockets",
+            "slug": "websockets",
+            "href": "/rust/docs/websockets"
+          },
+          {
+            "title": "Workflows",
+            "slug": "workflows",
+            "href": "/rust/docs/workflows"
+          }
+        ]
+      },
+      {
+        "title": "Database",
+        "items": [
+          {
+            "title": "Getting Started",
+            "slug": "database",
+            "href": "/rust/docs/database"
+          },
+          {
+            "title": "Query Builder",
+            "slug": "queries",
+            "href": "/rust/docs/queries"
+          },
+          {
+            "title": "Pagination",
+            "slug": "pagination",
+            "href": "/rust/docs/pagination"
+          },
+          {
+            "title": "Schema Builder",
+            "slug": "schema",
+            "href": "/rust/docs/schema"
+          },
+          {
+            "title": "Migrations",
+            "slug": "migrations",
+            "href": "/rust/docs/migrations"
+          },
+          {
+            "title": "Seeding",
+            "slug": "seeding",
+            "href": "/rust/docs/seeding"
+          },
+          {
+            "title": "Redis",
+            "slug": "redis",
+            "href": "/rust/docs/redis"
+          }
+        ]
+      },
+      {
+        "title": "Models",
+        "items": [
+          {
+            "title": "Getting Started",
+            "slug": "models",
+            "href": "/rust/docs/models"
+          },
+          {
+            "title": "Relationships",
+            "slug": "model-relationships",
+            "href": "/rust/docs/model-relationships"
+          },
+          {
+            "title": "Factories",
+            "slug": "factories",
+            "href": "/rust/docs/factories"
+          },
+          {
+            "title": "Search",
+            "slug": "search",
+            "href": "/rust/docs/search"
+          }
+        ]
+      },
+      {
+        "title": "Security",
+        "items": [
+          {
+            "title": "Authentication",
+            "slug": "authentication",
+            "href": "/rust/docs/authentication"
+          },
+          {
+            "title": "Authorization",
+            "slug": "authorization",
+            "href": "/rust/docs/authorization"
+          },
+          {
+            "title": "Email Verification",
+            "slug": "verification",
+            "href": "/rust/docs/verification"
+          },
+          {
+            "title": "Encryption",
+            "slug": "encryption",
+            "href": "/rust/docs/encryption"
+          },
+          {
+            "title": "Hashing",
+            "slug": "hashing",
+            "href": "/rust/docs/hashing"
+          },
+          {
+            "title": "Resetting Passwords",
+            "slug": "passwords",
+            "href": "/rust/docs/passwords"
+          },
+          {
+            "title": "Social Login",
+            "slug": "social-login",
+            "href": "/rust/docs/social-login"
+          }
+        ]
+      },
+      {
+        "title": "Communication",
+        "items": [
+          {
+            "title": "Mail",
+            "slug": "mail",
+            "href": "/rust/docs/mail"
+          },
+          {
+            "title": "Notifications",
+            "slug": "notifications",
+            "href": "/rust/docs/notifications"
+          },
+          {
+            "title": "Slack",
+            "slug": "slack",
+            "href": "/rust/docs/slack"
+          },
+          {
+            "title": "SMS",
+            "slug": "sms",
+            "href": "/rust/docs/sms"
+          }
+        ]
+      },
+      {
+        "title": "Utilities",
+        "items": [
+          {
+            "title": "Dates and Time",
+            "slug": "time",
+            "href": "/rust/docs/time"
+          },
+          {
+            "title": "Lottery",
+            "slug": "lottery",
+            "href": "/rust/docs/lottery"
+          },
+          {
+            "title": "Strings",
+            "slug": "strings",
+            "href": "/rust/docs/strings"
+          }
+        ]
+      },
+      {
+        "title": "Testing",
+        "items": [
+          {
+            "title": "Testing",
+            "slug": "testing",
+            "href": "/rust/docs/testing"
+          }
+        ]
+      }
+    ]
+  },
+  "go": {
+    "lang": "go",
+    "version": "0.x",
+    "sections": [
+      {
+        "title": "Getting Started",
+        "items": [
+          {
+            "title": "Installation",
+            "slug": "installation",
+            "href": "/go/docs/installation"
+          },
+          {
+            "title": "Development",
+            "slug": "development",
+            "href": "/go/docs/development"
+          },
+          {
+            "title": "Configuration",
+            "slug": "configuration",
+            "href": "/go/docs/configuration"
+          },
+          {
+            "title": "Directory Structure",
+            "slug": "structure",
+            "href": "/go/docs/structure"
+          },
+          {
+            "title": "Deployment",
+            "slug": "deployment",
+            "href": "/go/docs/deployment"
+          }
+        ]
+      },
+      {
+        "title": "Architecture Concepts",
+        "items": [
+          {
+            "title": "Request Lifecycle",
+            "slug": "lifecycle",
+            "href": "/go/docs/lifecycle"
+          },
+          {
+            "title": "Services",
+            "slug": "services",
+            "href": "/go/docs/services"
+          },
+          {
+            "title": "The Context",
+            "slug": "context",
+            "href": "/go/docs/context"
+          }
+        ]
+      },
+      {
+        "title": "The Basics",
+        "items": [
+          {
+            "title": "Routing",
+            "slug": "routing",
+            "href": "/go/docs/routing"
+          },
+          {
+            "title": "Handlers",
+            "slug": "handlers",
+            "href": "/go/docs/handlers"
+          },
+          {
+            "title": "Middleware",
+            "slug": "middleware",
+            "href": "/go/docs/middleware"
+          },
+          {
+            "title": "Requests",
+            "slug": "requests",
+            "href": "/go/docs/requests"
+          },
+          {
+            "title": "Validation",
+            "slug": "validation",
+            "href": "/go/docs/validation"
+          },
+          {
+            "title": "Responses",
+            "slug": "responses",
+            "href": "/go/docs/responses"
+          },
+          {
+            "title": "URL Generation",
+            "slug": "urls",
+            "href": "/go/docs/urls"
+          },
+          {
+            "title": "Session",
+            "slug": "session",
+            "href": "/go/docs/session"
+          },
+          {
+            "title": "Cookies",
+            "slug": "cookies",
+            "href": "/go/docs/cookies"
+          },
+          {
+            "title": "CSRF Protection",
+            "slug": "csrf",
+            "href": "/go/docs/csrf"
+          },
+          {
+            "title": "Error Handling",
+            "slug": "errors",
+            "href": "/go/docs/errors"
+          },
+          {
+            "title": "Logging",
+            "slug": "logging",
+            "href": "/go/docs/logging"
+          },
+          {
+            "title": "Tracing",
+            "slug": "tracing",
+            "href": "/go/docs/tracing"
+          }
+        ]
+      },
+      {
+        "title": "Frontend",
+        "items": [
+          {
+            "title": "Inertia (React / Vue / Svelte)",
+            "slug": "inertia",
+            "href": "/go/docs/inertia"
+          },
+          {
+            "title": "Views",
+            "slug": "views",
+            "href": "/go/docs/views"
+          },
+          {
+            "title": "Templates",
+            "slug": "templates",
+            "href": "/go/docs/templates"
+          },
+          {
+            "title": "Head Metadata",
+            "slug": "head",
+            "href": "/go/docs/head"
+          },
+          {
+            "title": "Asset Bundling (Vite)",
+            "slug": "vite",
+            "href": "/go/docs/vite"
+          }
+        ]
+      },
+      {
+        "title": "Digging Deeper",
+        "items": [
+          {
+            "title": "Broadcasting",
+            "slug": "broadcasting",
+            "href": "/go/docs/broadcasting"
+          },
+          {
+            "title": "Cache",
+            "slug": "cache",
+            "href": "/go/docs/cache"
+          },
+          {
+            "title": "Concurrency and Tasks",
+            "slug": "tasks",
+            "href": "/go/docs/tasks"
+          },
+          {
+            "title": "Console",
+            "slug": "console",
+            "href": "/go/docs/console"
+          },
+          {
+            "title": "Events",
+            "slug": "events",
+            "href": "/go/docs/events"
+          },
+          {
+            "title": "Feature Flags",
+            "slug": "feature-flags",
+            "href": "/go/docs/feature-flags"
+          },
+          {
+            "title": "File Storage",
+            "slug": "filesystem",
+            "href": "/go/docs/filesystem"
+          },
+          {
+            "title": "HTTP Client",
+            "slug": "http-client",
+            "href": "/go/docs/http-client"
+          },
+          {
+            "title": "Package Development",
+            "slug": "packages",
+            "href": "/go/docs/packages"
+          },
+          {
+            "title": "Processes",
+            "slug": "processes",
+            "href": "/go/docs/processes"
+          },
+          {
+            "title": "Queues",
+            "slug": "queues",
+            "href": "/go/docs/queues"
+          },
+          {
+            "title": "Rate Limiting",
+            "slug": "rate-limiting",
+            "href": "/go/docs/rate-limiting"
+          },
+          {
+            "title": "Task Scheduling",
+            "slug": "scheduling",
+            "href": "/go/docs/scheduling"
+          },
+          {
+            "title": "WebSockets",
+            "slug": "websockets",
+            "href": "/go/docs/websockets"
+          },
+          {
+            "title": "Workflows",
+            "slug": "workflows",
+            "href": "/go/docs/workflows"
+          }
+        ]
+      },
+      {
+        "title": "Database",
+        "items": [
+          {
+            "title": "Getting Started",
+            "slug": "database",
+            "href": "/go/docs/database"
+          },
+          {
+            "title": "Query Builder",
+            "slug": "queries",
+            "href": "/go/docs/queries"
+          },
+          {
+            "title": "Pagination",
+            "slug": "pagination",
+            "href": "/go/docs/pagination"
+          },
+          {
+            "title": "Schema Builder",
+            "slug": "schema",
+            "href": "/go/docs/schema"
+          },
+          {
+            "title": "Migrations",
+            "slug": "migrations",
+            "href": "/go/docs/migrations"
+          },
+          {
+            "title": "Seeding",
+            "slug": "seeding",
+            "href": "/go/docs/seeding"
+          },
+          {
+            "title": "Redis",
+            "slug": "redis",
+            "href": "/go/docs/redis"
+          }
+        ]
+      },
+      {
+        "title": "Models",
+        "items": [
+          {
+            "title": "Getting Started",
+            "slug": "models",
+            "href": "/go/docs/models"
+          },
+          {
+            "title": "Relationships",
+            "slug": "model-relationships",
+            "href": "/go/docs/model-relationships"
+          },
+          {
+            "title": "Factories",
+            "slug": "factories",
+            "href": "/go/docs/factories"
+          },
+          {
+            "title": "Search",
+            "slug": "search",
+            "href": "/go/docs/search"
+          }
+        ]
+      },
+      {
+        "title": "Security",
+        "items": [
+          {
+            "title": "Authentication",
+            "slug": "authentication",
+            "href": "/go/docs/authentication"
+          },
+          {
+            "title": "Authorization",
+            "slug": "authorization",
+            "href": "/go/docs/authorization"
+          },
+          {
+            "title": "Email Verification",
+            "slug": "verification",
+            "href": "/go/docs/verification"
+          },
+          {
+            "title": "Encryption",
+            "slug": "encryption",
+            "href": "/go/docs/encryption"
+          },
+          {
+            "title": "Hashing",
+            "slug": "hashing",
+            "href": "/go/docs/hashing"
+          },
+          {
+            "title": "Resetting Passwords",
+            "slug": "passwords",
+            "href": "/go/docs/passwords"
+          },
+          {
+            "title": "Social Login",
+            "slug": "social-login",
+            "href": "/go/docs/social-login"
+          }
+        ]
+      },
+      {
+        "title": "Communication",
+        "items": [
+          {
+            "title": "Mail",
+            "slug": "mail",
+            "href": "/go/docs/mail"
+          },
+          {
+            "title": "Notifications",
+            "slug": "notifications",
+            "href": "/go/docs/notifications"
+          },
+          {
+            "title": "Slack",
+            "slug": "slack",
+            "href": "/go/docs/slack"
+          },
+          {
+            "title": "SMS",
+            "slug": "sms",
+            "href": "/go/docs/sms"
+          }
+        ]
+      },
+      {
+        "title": "Utilities",
+        "items": [
+          {
+            "title": "Dates and Time",
+            "slug": "time",
+            "href": "/go/docs/time"
+          },
+          {
+            "title": "Lottery",
+            "slug": "lottery",
+            "href": "/go/docs/lottery"
+          },
+          {
+            "title": "Strings and Numbers",
+            "slug": "strings",
+            "href": "/go/docs/strings"
+          }
+        ]
+      },
+      {
+        "title": "Testing",
+        "items": [
+          {
+            "title": "Testing",
+            "slug": "testing",
+            "href": "/go/docs/testing"
+          }
+        ]
+      }
+    ]
+  }
+}

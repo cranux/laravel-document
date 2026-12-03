@@ -1,0 +1,591 @@
+{
+  "lang": "php",
+  "version": "13.x",
+  "sections": [
+    {
+      "title": "Prologue",
+      "items": [
+        {
+          "title": "Release Notes",
+          "slug": "releases",
+          "href": "/php/docs/13.x/releases"
+        },
+        {
+          "title": "Upgrade Guide",
+          "slug": "upgrade",
+          "href": "/php/docs/13.x/upgrade"
+        },
+        {
+          "title": "Contribution Guide",
+          "slug": "contributions",
+          "href": "/php/docs/13.x/contributions"
+        }
+      ]
+    },
+    {
+      "title": "Getting Started",
+      "items": [
+        {
+          "title": "Installation",
+          "slug": "installation",
+          "href": "/php/docs/13.x/installation"
+        },
+        {
+          "title": "Configuration",
+          "slug": "configuration",
+          "href": "/php/docs/13.x/configuration"
+        },
+        {
+          "title": "Agentic Development",
+          "slug": "ai",
+          "href": "/php/docs/13.x/ai"
+        },
+        {
+          "title": "Directory Structure",
+          "slug": "structure",
+          "href": "/php/docs/13.x/structure"
+        },
+        {
+          "title": "Frontend",
+          "slug": "frontend",
+          "href": "/php/docs/13.x/frontend"
+        },
+        {
+          "title": "Starter Kits",
+          "slug": "starter-kits",
+          "href": "/php/docs/13.x/starter-kits"
+        },
+        {
+          "title": "Deployment",
+          "slug": "deployment",
+          "href": "/php/docs/13.x/deployment"
+        }
+      ]
+    },
+    {
+      "title": "Architecture Concepts",
+      "items": [
+        {
+          "title": "Request Lifecycle",
+          "slug": "lifecycle",
+          "href": "/php/docs/13.x/lifecycle"
+        },
+        {
+          "title": "Service Container",
+          "slug": "container",
+          "href": "/php/docs/13.x/container"
+        },
+        {
+          "title": "Service Providers",
+          "slug": "providers",
+          "href": "/php/docs/13.x/providers"
+        },
+        {
+          "title": "Facades",
+          "slug": "facades",
+          "href": "/php/docs/13.x/facades"
+        }
+      ]
+    },
+    {
+      "title": "The Basics",
+      "items": [
+        {
+          "title": "Routing",
+          "slug": "routing",
+          "href": "/php/docs/13.x/routing"
+        },
+        {
+          "title": "Middleware",
+          "slug": "middleware",
+          "href": "/php/docs/13.x/middleware"
+        },
+        {
+          "title": "CSRF Protection",
+          "slug": "csrf",
+          "href": "/php/docs/13.x/csrf"
+        },
+        {
+          "title": "Controllers",
+          "slug": "controllers",
+          "href": "/php/docs/13.x/controllers"
+        },
+        {
+          "title": "Requests",
+          "slug": "requests",
+          "href": "/php/docs/13.x/requests"
+        },
+        {
+          "title": "Responses",
+          "slug": "responses",
+          "href": "/php/docs/13.x/responses"
+        },
+        {
+          "title": "Views",
+          "slug": "views",
+          "href": "/php/docs/13.x/views"
+        },
+        {
+          "title": "Blade Templates",
+          "slug": "blade",
+          "href": "/php/docs/13.x/blade"
+        },
+        {
+          "title": "Asset Bundling",
+          "slug": "vite",
+          "href": "/php/docs/13.x/vite"
+        },
+        {
+          "title": "URL Generation",
+          "slug": "urls",
+          "href": "/php/docs/13.x/urls"
+        },
+        {
+          "title": "Session",
+          "slug": "session",
+          "href": "/php/docs/13.x/session"
+        },
+        {
+          "title": "Validation",
+          "slug": "validation",
+          "href": "/php/docs/13.x/validation"
+        },
+        {
+          "title": "Error Handling",
+          "slug": "errors",
+          "href": "/php/docs/13.x/errors"
+        },
+        {
+          "title": "Logging",
+          "slug": "logging",
+          "href": "/php/docs/13.x/logging"
+        }
+      ]
+    },
+    {
+      "title": "Digging Deeper",
+      "items": [
+        {
+          "title": "Artisan Console",
+          "slug": "artisan",
+          "href": "/php/docs/13.x/artisan"
+        },
+        {
+          "title": "Broadcasting",
+          "slug": "broadcasting",
+          "href": "/php/docs/13.x/broadcasting"
+        },
+        {
+          "title": "Cache",
+          "slug": "cache",
+          "href": "/php/docs/13.x/cache"
+        },
+        {
+          "title": "Collections",
+          "slug": "collections",
+          "href": "/php/docs/13.x/collections"
+        },
+        {
+          "title": "Concurrency",
+          "slug": "concurrency",
+          "href": "/php/docs/13.x/concurrency"
+        },
+        {
+          "title": "Context",
+          "slug": "context",
+          "href": "/php/docs/13.x/context"
+        },
+        {
+          "title": "Contracts",
+          "slug": "contracts",
+          "href": "/php/docs/13.x/contracts"
+        },
+        {
+          "title": "Events",
+          "slug": "events",
+          "href": "/php/docs/13.x/events"
+        },
+        {
+          "title": "File Storage",
+          "slug": "filesystem",
+          "href": "/php/docs/13.x/filesystem"
+        },
+        {
+          "title": "Helpers",
+          "slug": "helpers",
+          "href": "/php/docs/13.x/helpers"
+        },
+        {
+          "title": "HTTP Client",
+          "slug": "http-client",
+          "href": "/php/docs/13.x/http-client"
+        },
+        {
+          "title": "Images",
+          "slug": "images",
+          "href": "/php/docs/13.x/images"
+        },
+        {
+          "title": "Localization",
+          "slug": "localization",
+          "href": "/php/docs/13.x/localization"
+        },
+        {
+          "title": "Mail",
+          "slug": "mail",
+          "href": "/php/docs/13.x/mail"
+        },
+        {
+          "title": "Notifications",
+          "slug": "notifications",
+          "href": "/php/docs/13.x/notifications"
+        },
+        {
+          "title": "Package Development",
+          "slug": "packages",
+          "href": "/php/docs/13.x/packages"
+        },
+        {
+          "title": "Processes",
+          "slug": "processes",
+          "href": "/php/docs/13.x/processes"
+        },
+        {
+          "title": "Queues",
+          "slug": "queues",
+          "href": "/php/docs/13.x/queues"
+        },
+        {
+          "title": "Rate Limiting",
+          "slug": "rate-limiting",
+          "href": "/php/docs/13.x/rate-limiting"
+        },
+        {
+          "title": "Search",
+          "slug": "search",
+          "href": "/php/docs/13.x/search"
+        },
+        {
+          "title": "Strings",
+          "slug": "strings",
+          "href": "/php/docs/13.x/strings"
+        },
+        {
+          "title": "Task Scheduling",
+          "slug": "scheduling",
+          "href": "/php/docs/13.x/scheduling"
+        }
+      ]
+    },
+    {
+      "title": "Security",
+      "items": [
+        {
+          "title": "Authentication",
+          "slug": "authentication",
+          "href": "/php/docs/13.x/authentication"
+        },
+        {
+          "title": "Authorization",
+          "slug": "authorization",
+          "href": "/php/docs/13.x/authorization"
+        },
+        {
+          "title": "Email Verification",
+          "slug": "verification",
+          "href": "/php/docs/13.x/verification"
+        },
+        {
+          "title": "Encryption",
+          "slug": "encryption",
+          "href": "/php/docs/13.x/encryption"
+        },
+        {
+          "title": "Hashing",
+          "slug": "hashing",
+          "href": "/php/docs/13.x/hashing"
+        },
+        {
+          "title": "Password Reset",
+          "slug": "passwords",
+          "href": "/php/docs/13.x/passwords"
+        }
+      ]
+    },
+    {
+      "title": "Database",
+      "items": [
+        {
+          "title": "Getting Started",
+          "slug": "database",
+          "href": "/php/docs/13.x/database"
+        },
+        {
+          "title": "Query Builder",
+          "slug": "queries",
+          "href": "/php/docs/13.x/queries"
+        },
+        {
+          "title": "Pagination",
+          "slug": "pagination",
+          "href": "/php/docs/13.x/pagination"
+        },
+        {
+          "title": "Migrations",
+          "slug": "migrations",
+          "href": "/php/docs/13.x/migrations"
+        },
+        {
+          "title": "Seeding",
+          "slug": "seeding",
+          "href": "/php/docs/13.x/seeding"
+        },
+        {
+          "title": "Redis",
+          "slug": "redis",
+          "href": "/php/docs/13.x/redis"
+        },
+        {
+          "title": "MongoDB",
+          "slug": "mongodb",
+          "href": "/php/docs/13.x/mongodb"
+        }
+      ]
+    },
+    {
+      "title": "Eloquent ORM",
+      "items": [
+        {
+          "title": "Getting Started",
+          "slug": "eloquent",
+          "href": "/php/docs/13.x/eloquent"
+        },
+        {
+          "title": "Relationships",
+          "slug": "eloquent-relationships",
+          "href": "/php/docs/13.x/eloquent-relationships"
+        },
+        {
+          "title": "Collections",
+          "slug": "eloquent-collections",
+          "href": "/php/docs/13.x/eloquent-collections"
+        },
+        {
+          "title": "Mutators / Casts",
+          "slug": "eloquent-mutators",
+          "href": "/php/docs/13.x/eloquent-mutators"
+        },
+        {
+          "title": "API Resources",
+          "slug": "eloquent-resources",
+          "href": "/php/docs/13.x/eloquent-resources"
+        },
+        {
+          "title": "Serialization",
+          "slug": "eloquent-serialization",
+          "href": "/php/docs/13.x/eloquent-serialization"
+        },
+        {
+          "title": "Factories",
+          "slug": "eloquent-factories",
+          "href": "/php/docs/13.x/eloquent-factories"
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "items": [
+        {
+          "title": "Getting Started",
+          "slug": "ai-getting-started",
+          "href": "/php/docs/13.x/ai-getting-started"
+        },
+        {
+          "title": "AI SDK",
+          "slug": "ai-sdk",
+          "href": "/php/docs/13.x/ai-sdk"
+        },
+        {
+          "title": "Converse",
+          "slug": "converse",
+          "href": "/php/docs/13.x/converse"
+        },
+        {
+          "title": "MCP",
+          "slug": "mcp",
+          "href": "/php/docs/13.x/mcp"
+        },
+        {
+          "title": "Boost",
+          "slug": "boost",
+          "href": "/php/docs/13.x/boost"
+        },
+        {
+          "title": "Agent Kit",
+          "slug": "agent-kit",
+          "href": "/php/docs/13.x/agent-kit"
+        }
+      ]
+    },
+    {
+      "title": "Testing",
+      "items": [
+        {
+          "title": "Getting Started",
+          "slug": "testing",
+          "href": "/php/docs/13.x/testing"
+        },
+        {
+          "title": "HTTP Tests",
+          "slug": "http-tests",
+          "href": "/php/docs/13.x/http-tests"
+        },
+        {
+          "title": "Console Tests",
+          "slug": "console-tests",
+          "href": "/php/docs/13.x/console-tests"
+        },
+        {
+          "title": "Browser Tests",
+          "slug": "dusk",
+          "href": "/php/docs/13.x/dusk"
+        },
+        {
+          "title": "Database",
+          "slug": "database-testing",
+          "href": "/php/docs/13.x/database-testing"
+        },
+        {
+          "title": "Mocking",
+          "slug": "mocking",
+          "href": "/php/docs/13.x/mocking"
+        }
+      ]
+    },
+    {
+      "title": "Packages",
+      "items": [
+        {
+          "title": "Cashier (Stripe)",
+          "slug": "billing",
+          "href": "/php/docs/13.x/billing"
+        },
+        {
+          "title": "Cashier (Paddle)",
+          "slug": "cashier-paddle",
+          "href": "/php/docs/13.x/cashier-paddle"
+        },
+        {
+          "title": "Dusk",
+          "slug": "dusk",
+          "href": "/php/docs/13.x/dusk"
+        },
+        {
+          "title": "Envoy",
+          "slug": "envoy",
+          "href": "/php/docs/13.x/envoy"
+        },
+        {
+          "title": "Fortify",
+          "slug": "fortify",
+          "href": "/php/docs/13.x/fortify"
+        },
+        {
+          "title": "Folio",
+          "slug": "folio",
+          "href": "/php/docs/13.x/folio"
+        },
+        {
+          "title": "Head",
+          "slug": "head",
+          "href": "/php/docs/13.x/head"
+        },
+        {
+          "title": "Homestead",
+          "slug": "homestead",
+          "href": "/php/docs/13.x/homestead"
+        },
+        {
+          "title": "Horizon",
+          "slug": "horizon",
+          "href": "/php/docs/13.x/horizon"
+        },
+        {
+          "title": "Mix",
+          "slug": "mix",
+          "href": "/php/docs/13.x/mix"
+        },
+        {
+          "title": "Octane",
+          "slug": "octane",
+          "href": "/php/docs/13.x/octane"
+        },
+        {
+          "title": "Passport",
+          "slug": "passport",
+          "href": "/php/docs/13.x/passport"
+        },
+        {
+          "title": "Pennant",
+          "slug": "pennant",
+          "href": "/php/docs/13.x/pennant"
+        },
+        {
+          "title": "Pint",
+          "slug": "pint",
+          "href": "/php/docs/13.x/pint"
+        },
+        {
+          "title": "Precognition",
+          "slug": "precognition",
+          "href": "/php/docs/13.x/precognition"
+        },
+        {
+          "title": "Prompts",
+          "slug": "prompts",
+          "href": "/php/docs/13.x/prompts"
+        },
+        {
+          "title": "Pulse",
+          "slug": "pulse",
+          "href": "/php/docs/13.x/pulse"
+        },
+        {
+          "title": "Reverb",
+          "slug": "reverb",
+          "href": "/php/docs/13.x/reverb"
+        },
+        {
+          "title": "Sail",
+          "slug": "sail",
+          "href": "/php/docs/13.x/sail"
+        },
+        {
+          "title": "Sanctum",
+          "slug": "sanctum",
+          "href": "/php/docs/13.x/sanctum"
+        },
+        {
+          "title": "Scout",
+          "slug": "scout",
+          "href": "/php/docs/13.x/scout"
+        },
+        {
+          "title": "Socialite",
+          "slug": "socialite",
+          "href": "/php/docs/13.x/socialite"
+        },
+        {
+          "title": "Telescope",
+          "slug": "telescope",
+          "href": "/php/docs/13.x/telescope"
+        },
+        {
+          "title": "Valet",
+          "slug": "valet",
+          "href": "/php/docs/13.x/valet"
+        }
+      ]
+    }
+  ]
+}

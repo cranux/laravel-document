@@ -1,0 +1,47 @@
+{
+  "php": {
+    "label": "PHP",
+    "badge": "#777BB4",
+    "defaultVersion": "13.x",
+    "versions": [
+      {
+        "id": "13.x",
+        "label": "13.x（最新）",
+        "repo": "laravel/docs",
+        "branch": "13.x",
+        "docsPrefix": "",
+        "status": "latest"
+      }
+    ]
+  },
+  "rust": {
+    "label": "Rust",
+    "badge": "#DEA584",
+    "defaultVersion": "0.x",
+    "versions": [
+      {
+        "id": "0.x",
+        "label": "0.x（最新）",
+        "repo": "laravel/rust-framework",
+        "branch": "0.x",
+        "docsPrefix": "docs/",
+        "status": "latest"
+      }
+    ]
+  },
+  "go": {
+    "label": "Go",
+    "badge": "#00ADD8",
+    "defaultVersion": "0.x",
+    "versions": [
+      {
+        "id": "0.x",
+        "label": "0.x（最新）",
+        "repo": "laravel/go-framework",
+        "branch": "0.x",
+        "docsPrefix": "docs/",
+        "status": "latest"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+node_modules
+docs/.vitepress/cache
+docs/.vitepress/dist
+.translate-cache
+.DS_Store
+*.log
